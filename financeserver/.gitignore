@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+Include/
+Lib/
+Scripts/
+pyvenv.cfg
+
+# Local runtime data
+*.db
+*.db-*
+rules_cache.json
+
+# Local config
+.env
+
+# Editor / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+finance.db

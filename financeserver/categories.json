@@ -1,0 +1,88 @@
+{
+    "Rent": [
+        "rent",
+        "landlord",
+        "letting",
+        "property"
+    ],
+    "Groceries": [
+        "tesco",
+        "sainsbury",
+        "asda",
+        "waitrose",
+        "aldi",
+        "lidl",
+        "morrisons",
+        "ocado",
+        "coop"
+    ],
+    "Eating out": [
+        "deliveroo",
+        "just eat",
+        "uber eats",
+        "mcdonalds",
+        "kfc",
+        "costa",
+        "starbucks",
+        "nandos",
+        "greggs"
+    ],
+    "Transport": [
+        "tfl",
+        "trainline",
+        "national rail",
+        "uber",
+        "bolt",
+        "bus",
+        "oyster",
+        "avanti",
+        "gwr"
+    ],
+    "Utilities": [
+        "british gas",
+        "edf",
+        "octopus",
+        "thames water",
+        "bt ",
+        "sky ",
+        "virgin media",
+        "bulb"
+    ],
+    "Subscriptions": [
+        "netflix",
+        "spotify",
+        "apple",
+        "amazon prime",
+        "disney",
+        "youtube",
+        "adobe"
+    ],
+    "Healthcare": [
+        "boots",
+        "lloyds pharmacy",
+        "gp ",
+        "nhs",
+        "dentist",
+        "optician",
+        "pharmacy"
+    ],
+    "Shopping": [
+        "amazon",
+        "amzn",
+        "amzn mktp",
+        "ebay",
+        "asos",
+        "next",
+        "primark",
+        "argos",
+        "john lewis",
+        "zara"
+    ],
+    "Transfers": [
+        "transfer",
+        "faster payment",
+        "standing order",
+        "direct debit",
+        "bacs"
+    ]
+}

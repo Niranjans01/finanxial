@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+pydantic
+dateparser
+requests
+httpx
+python-dotenv
+pytest
